@@ -1,0 +1,48 @@
+Warning: Found unknown `coverage` config for profile `test` defined in foundry.toml.
+Compiling 233 files with Solc 0.8.17
+Solc 0.8.17 finished in 2.36s
+Compiler run successful with warnings:
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/mocks/SimpleOneStepProofEntry.sol:24:5:
+   |
+24 |     function proveOneStep(
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+
+Ran 30 tests for test/foundry/independent-test/SequencerInbox_AnyTrustKeysetGate.t.sol:SequencerInbox_AnyTrustKeysetGate_Test
+[PASS] testAddSequencerL2BatchFromOrigin((uint64,uint64,uint64)) (runs: 1000, μ: 12053896, ~: 12053896)
+[PASS] testAddSequencerL2BatchFromOriginReverts() (gas: 25028382)
+[PASS] testAddSequencerL2BatchFromOrigin_ArbitrumHosted((uint64,uint64,uint64)) (runs: 1000, μ: 11491088, ~: 11491088)
+[PASS] testAddSequencerL2BatchFromOrigin_ArbitrumHostedFeeTokenBased() (gas: 15026216)
+[PASS] testConstructor() (gas: 16709097)
+[PASS] testFuzz_addSequencerBatch_FeeToken(uint256) (runs: 1000, μ: 15031750, ~: 15031153)
+Logs:
+  Bound Result 72648264959
+
+[PASS] testInitialize((uint64,uint64,uint64)) (runs: 1000, μ: 11823803, ~: 11823803)
+[PASS] testInitialize_FeeTokenBased((uint64,uint64,uint64)) (runs: 1000, μ: 15351068, ~: 15351068)
+[PASS] testInitialize_revert_CannotSetFeeTokenPricer() (gas: 10845882)
+[PASS] testInitialize_revert_NativeTokenMismatch_EthFeeToken((uint64,uint64,uint64)) (runs: 1000, μ: 11744356, ~: 11744356)
+[PASS] testInitialize_revert_NativeTokenMismatch_FeeTokenEth((uint64,uint64,uint64)) (runs: 1000, μ: 15249256, ~: 15249256)
+[PASS] testPostUpgradeInitAlreadyInitBuffer((uint64,uint64,uint64)) (runs: 1000, μ: 18156247, ~: 18156248)
+[PASS] testPostUpgradeInitBadInitBuffer((uint64,uint64,uint64),(uint64,uint64,uint64)) (runs: 1000, μ: 18171129, ~: 18171112)
+[PASS] testPostUpgradeInitBuffer((uint64,uint64,uint64)) (runs: 1000, μ: 18238732, ~: 18238733)
+[PASS] testSetBufferConfig((uint64,uint64,uint64)) (runs: 1000, μ: 11313910, ~: 11313911)
+[PASS] testSetBufferConfigInvalid((uint64,uint64,uint64)) (runs: 1000, μ: 11308454, ~: 11308442)
+[PASS] testSetFeeTokenPricer() (gas: 14780725)
+[PASS] testSetFeeTokenPricer_revert_CannotSetFeeTokenPricer() (gas: 11252967)
+[PASS] testSetFeeTokenPricer_revert_NotRollupOwner() (gas: 11254327)
+[PASS] testSetMaxTimeVariation(uint256,uint256,uint256,uint256) (runs: 1000, μ: 11257661, ~: 11256373)
+[PASS] test_batchPoster_rejectsNonAllowlistedPoster() (gas: 11242020)
+[PASS] test_dasBatch_acceptsOnceOwnerRegistersMatchingKeyset() (gas: 11417791)
+[PASS] test_dasBatch_rejectsUnregisteredKeyset() (gas: 11261671)
+[PASS] test_dasBatch_revertsAgainAfterOwnerInvalidatesKeyset() (gas: 11300860)
+[PASS] test_postUpgradeInit_revert_AlreadyInit() (gas: 11310658)
+[PASS] test_postUpgradeInit_revert_NotDelayBufferable() (gas: 11255258)
+[PASS] test_setIsBatchPoster_revertsForNonOwner() (gas: 11255590)
+[PASS] test_setValidKeyset_revertsForNonOwner() (gas: 11255064)
+[PASS] test_updateRollupAddress() (gas: 11317130)
+[PASS] test_updateRollupAddress_revert_NotOwner() (gas: 11309978)
+Suite result: ok. 30 passed; 0 failed; 0 skipped; finished in 3.60s (7.15s CPU time)
+
+Ran 1 test suite in 3.60s (3.60s CPU time): 30 tests passed, 0 failed, 0 skipped (30 total tests)
