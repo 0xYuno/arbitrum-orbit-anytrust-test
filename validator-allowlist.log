@@ -1,0 +1,129 @@
+Warning: Found unknown `coverage` config for profile `test` defined in foundry.toml.
+Compiling 229 files with Solc 0.8.17
+Solc 0.8.17 finished in 2.78s
+Compiler run successful with warnings:
+Warning (2072): Unused local variable.
+   --> test/foundry/Rollup.t.sol:308:33:
+    |
+308 |         (bytes32 assertionHash, AssertionState memory state, uint64 inboxcount) =
+    |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/foundry/Rollup.t.sol:308:62:
+    |
+308 |         (bytes32 assertionHash, AssertionState memory state, uint64 inboxcount) =
+    |                                                              ^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+   --> test/foundry/Rollup.t.sol:489:9:
+    |
+489 |         uint64 inboxcount = uint64(_createNewBatch());
+    |         ^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+    --> test/foundry/Rollup.t.sol:1385:9:
+     |
+1385 |         uint64 inboxcount = uint64(_createNewBatch());
+     |         ^^^^^^^^^^^^^^^^^
+
+Warning (2072): Unused local variable.
+    --> test/foundry/Rollup.t.sol:1676:9:
+     |
+1676 |         uint64 inboxcount = uint64(_createNewBatch());
+     |         ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> test/foundry/independent-test/RollupUserLogic_ValidatorAllowlist.t.sol:25:41:
+   |
+25 |     function _buildFirstAssertionInputs(address withdrawalAddress)
+   |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/mocks/SimpleOneStepProofEntry.sol:24:5:
+   |
+24 |     function proveOneStep(
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+
+Warning: the following cheatcode(s) are deprecated and will be removed in future versions:
+  snapshot(): replaced by `snapshotState`
+  revertTo(uint256): replaced by `revertToState`
+Ran 75 tests for test/foundry/independent-test/RollupUserLogic_ValidatorAllowlist.t.sol:RollupUserLogic_ValidatorAllowlist_Test
+[PASS] testAddToDepositWithdrawalAddressCheck() (gas: 4136171)
+[PASS] testAssertionHash() (gas: 25169)
+[PASS] testAssertionStateHash() (gas: 20656)
+[PASS] testCannotDecreaseBaseStakeWithForkedAssertionTree() (gas: 3980009)
+[PASS] testConfirmAssertionWhenPaused() (gas: 497125)
+[PASS] testDecreaseBaseStake() (gas: 953714)
+[PASS] testGenesisAssertionConfirmed() (gas: 27913)
+[PASS] testIncreaseBaseStake() (gas: 54074)
+[PASS] testPartialDepositCanWithdraw() (gas: 308197)
+[PASS] testPartialDepositCannotMakeAssertion() (gas: 308590)
+[PASS] testRevertAddToDepositNotStaker() (gas: 4137788)
+[PASS] testRevertAddToDepositNotValidator() (gas: 4137395)
+[PASS] testRevertAlreadyStaked() (gas: 443915)
+[PASS] testRevertChainIDFork() (gas: 42512)
+[PASS] testRevertConfirmBeforeAfterPeriodBlocks() (gas: 4075356)
+[PASS] testRevertConfirmSiblingedAssertions() (gas: 2964905)
+[PASS] testRevertConfirmWrongInput() (gas: 476628)
+[PASS] testRevertCreateChildReducedStake() (gas: 606079)
+[PASS] testRevertFastConfirmNewAssertionConfirmed() (gas: 539410)
+[PASS] testRevertFastConfirmNewAssertionNotConfirmer() (gas: 277592)
+[PASS] testRevertFastConfirmNotConfirmer() (gas: 456934)
+[PASS] testRevertFastConfirmNotPending() (gas: 539508)
+[PASS] testRevertIdenticalAssertions() (gas: 491128)
+[PASS] testRevertInitAdminLogicDirectly() (gas: 8293172)
+[PASS] testRevertInitTwice() (gas: 32643)
+[PASS] testRevertInitUserLogicDirectly() (gas: 6991787)
+[PASS] testRevertInvalidPrev() (gas: 471242)
+[PASS] testRevertNotBatchPoster() (gas: 49742)
+[PASS] testRevertReduceDepositActive() (gas: 437657)
+[PASS] testRevertRemoveWhitelistAfterFork() (gas: 18656)
+[PASS] testRevertRemoveWhitelistAfterForkAgain() (gas: 24304)
+[PASS] testRevertRemoveWhitelistAfterValidatorAfk() (gas: 28755)
+[PASS] testRevertSetChallengeManager() (gas: 16124)
+[PASS] testRevertUpgradeNotAdmin() (gas: 8294987)
+[PASS] testRevertUpgradeNotUUPS() (gas: 26667)
+[PASS] testRevertUpgradePrimaryAsSecondary() (gas: 8302210)
+[PASS] testRevertUpgradeSecondaryAsPrimary() (gas: 7008198)
+[PASS] testRevertWithdrawActiveStake() (gas: 4135033)
+[PASS] testRevertWithdrawStake() (gas: 4140660)
+[PASS] testRevertZeroWithdrawalAddress() (gas: 442955)
+[PASS] testSuccessAddToDeposit() (gas: 4145555)
+[PASS] testSuccessConfirmEdgeByTime() (gas: 4130309)
+[PASS] testSuccessConfirmUnchallengedAssertions() (gas: 526065)
+[PASS] testSuccessCreate2Edge() (gas: 4938653)
+[PASS] testSuccessCreateAssertion() (gas: 434463)
+[PASS] testSuccessCreateAssertionUsingAddToDeposit() (gas: 461581)
+[PASS] testSuccessCreateChallenge() (gas: 3952260)
+[PASS] testSuccessCreateErroredAssertions() (gas: 434759)
+[PASS] testSuccessCreateSecondAssertion() (gas: 574803)
+[PASS] testSuccessCreateSecondChild() (gas: 2929822)
+[PASS] testSuccessCreateSecondChildDifferentRoot() (gas: 3179240)
+[PASS] testSuccessFastConfirmNewAssertion() (gas: 336881)
+[PASS] testSuccessFastConfirmNewAssertionPending() (gas: 515794)
+[PASS] testSuccessFastConfirmNext() (gas: 517293)
+[PASS] testSuccessFastConfirmSkipOne() (gas: 621068)
+[PASS] testSuccessGetStaker() (gas: 445346)
+[PASS] testSuccessOwner() (gas: 15926)
+[PASS] testSuccessPause() (gas: 41914)
+[PASS] testSuccessPauseResume() (gas: 32751)
+[PASS] testSuccessReduceDeposit() (gas: 4184655)
+[PASS] testSuccessRemoveWhitelistAfterFork() (gas: 21469)
+[PASS] testSuccessRemoveWhitelistAfterValidatorAfk() (gas: 542419)
+[PASS] testSuccessSetChallengeManager() (gas: 34227)
+[PASS] testSuccessSetValidatorAfk(uint32) (runs: 1000, μ: 564333, ~: 564333)
+[PASS] testSuccessUpgradePrimary() (gas: 8308388)
+[PASS] testSuccessUpgradePrimaryAndCall() (gas: 8339587)
+[PASS] testSuccessUpgradeSecondary() (gas: 7014372)
+[PASS] testSuccessValidatorAfkDisable() (gas: 553429)
+[PASS] testSuccessWithdrawExcessStake() (gas: 2929124)
+[PASS] testSuccessWithdrawStake() (gas: 4098440)
+[PASS] test_allowlistedValidator_canStake() (gas: 438528)
+[PASS] test_onceWhitelistDisabledByOwner_sameOutsiderCanStakeToo() (gas: 515752)
+[PASS] test_outsider_cannotStake_whileWhitelistEnabled() (gas: 211743)
+[PASS] test_setValidator_revertsForNonOwner() (gas: 20659)
+[PASS] test_validatorWhitelist_isEnabledByDefault() (gas: 15617)
+Suite result: ok. 75 passed; 0 failed; 0 skipped; finished in 367.31ms (399.27ms CPU time)
+
+Ran 1 test suite in 370.62ms (367.31ms CPU time): 75 tests passed, 0 failed, 0 skipped (75 total tests)
